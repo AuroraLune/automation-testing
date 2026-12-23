@@ -9,6 +9,7 @@ class CheckoutPage:
         self.continue_button = page.locator('[data-test="continue"]')
         self.finish_button = page.locator('[data-test="finish"]')
         self.checkout_complete_container = page.locator('[data-test="checkout-complete-container"]')
+        self.error = page.locator('[data-test="error"]')
 
     def fill_info(self, first, last, postal):
         self.first_name.fill(first) 
